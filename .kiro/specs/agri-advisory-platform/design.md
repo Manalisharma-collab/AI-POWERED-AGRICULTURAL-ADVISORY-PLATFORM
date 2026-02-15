@@ -141,7 +141,6 @@ Each government tenant has:
 - Kubernetes for container orchestration
 - Docker for containerization
 - Terraform for infrastructure as code
-- Prometheus + Grafana for monitoring
 
 ## Components and Interfaces
 
